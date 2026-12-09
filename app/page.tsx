@@ -36,7 +36,6 @@ export default async function Home() {
             loop
             playsInline
             preload="auto"
-            poster="/hero.png"
             className="h-full w-full object-cover object-[74%_center] lg:object-[center_right]"
           >
             <source src="/hero.mp4" type="video/mp4" />
